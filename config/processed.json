@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://i.qbitai.com/wp-content/uploads/2026/10/c9e415dc2d193dd733d93d3ff000029b.webp",
-    "https://mcp.aibase.com/explore",
-    "https://model.aibase.com/calculator",
-    "https://model.aibase.com/arena",
-    "https://i.qbitai.com/wp-content/uploads/2026/10/555.png",
     "https://www.qbitai.com/2026/10/502035.html",
     "https://www.qbitai.com/tag/%e4%ba%ba%e5%bd%a2%e6%9c%ba%e5%99%a8%e4%ba%ba",
     "https://mcp.aibase.com/client",
@@ -499,7 +494,12 @@
     "https://model.aibase.com/providers",
     "https://www.qbitai.com/category/%e8%b5%84%e8%ae%af",
     "https://www.qbitai.com/category/auto",
-    "https://www.qbitai.com/category/zhiku"
+    "https://www.qbitai.com/category/zhiku",
+    "https://model.aibase.com/leaderboard/text-generation",
+    "https://model.aibase.com/compare",
+    "https://www.qbitai.com/category/huodong",
+    "https://www.qbitai.com/meet/meet2026/",
+    "https://www.qbitai.com/2026/12/516410.html"
   ],
-  "lastRun": "2026-12-10T02:50:06.788Z"
+  "lastRun": "2026-12-10T22:21:53.331Z"
 }
