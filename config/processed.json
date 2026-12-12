@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.qbitai.com/2026/10/502330.html",
-    "https://www.qbitai.com/?author=23",
-    "https://mcp.aibase.com/submit",
-    "https://mcp.aibase.com/playground",
-    "https://mcp.aibase.com/inspector",
-    "https://www.qbitai.com/wp-content/uploads/2019/01/qrcode_QbitAI_1.jpg",
     "https://i.qbitai.com/wp-content/uploads/2026/10/b0e3549f3a04b0dcfa1da7648e5b26e2.gif",
     "https://i.qbitai.com/wp-content/uploads/2026/10/f572e17eb0c11c5b19321caaf9b287f8.jpeg",
     "https://www.qbitai.com/2026/10/502422.html",
@@ -499,7 +493,13 @@
     "https://model.aibase.com/arena",
     "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-10-11.png",
     "https://www.qbitai.com/2026/12/516434.html",
-    "https://www.qbitai.com/2026/12/516554.html"
+    "https://www.qbitai.com/2026/12/516554.html",
+    "https://mcp.aibase.com/client",
+    "https://mcp.aibase.com/server/doc",
+    "https://mcp.aibase.com/ranking",
+    "https://www.qbitai.com/",
+    "https://i.qbitai.com/wp-content/uploads/2026/12/%E5%B0%81%E9%9D%A2%E5%A4%A7%E5%9B%BE-1.png",
+    "https://i.qbitai.com/wp-content/uploads/2026/12/0b5a8f1bce66ac48588ed5bc5c2f51ae.png"
   ],
-  "lastRun": "2026-12-11T14:48:35.597Z"
+  "lastRun": "2026-12-12T09:21:08.287Z"
 }
