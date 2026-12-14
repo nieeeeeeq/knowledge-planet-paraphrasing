@@ -1,9 +1,5 @@
 {
   "urls": [
-    "https://app.aibase.com/geo",
-    "https://www.aibase.com/news/31544",
-    "https://i.qbitai.com/wp-content/uploads/2026/10/ScreenShot_2026-10-09_180010_280@2x-1.png",
-    "https://www.qbitai.com/2026/10/502541.html",
     "https://www.qbitai.com/2026/10/502496.html",
     "https://model.aibase.com/tools/pc-check",
     "https://model.aibase.com/tools/server-config-calculator",
@@ -499,7 +495,11 @@
     "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-23-1-e1797043185584.jpg",
     "https://i.qbitai.com/wp-content/uploads/2026/12/26ca5095b3457292e2c468ba8a7848f7.png",
     "https://www.qbitai.com/2026/12/516918.html",
-    "https://www.qbitai.com/?author=47845"
+    "https://www.qbitai.com/?author=47845",
+    "https://app.aibase.com/business/index.html",
+    "https://i.qbitai.com/wp-content/uploads/2026/12/46276fcf2c88716ac4c6f925e83cdced.jpeg",
+    "https://www.qbitai.com/2026/12/517224.html",
+    "https://www.qbitai.com/?author=19"
   ],
-  "lastRun": "2026-12-13T21:16:54.913Z"
+  "lastRun": "2026-12-14T13:45:44.126Z"
 }
